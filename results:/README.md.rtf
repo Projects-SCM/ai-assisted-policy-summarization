@@ -1,0 +1,120 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica-Bold;\f1\fswiss\fcharset0 Helvetica;\f2\fswiss\fcharset0 Helvetica-Oblique;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\margl1440\margr1440\vieww15600\viewh10720\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\b\fs24 \cf0 Results (Exploratory)
+\f1\b0 \
+\
+This directory contains exploratory analyses and visual artifacts generated as part of an\
+AI-assisted policy text summarization research project focused on U.S. state drug policies\
+(PDMP-related legislation).\
+\
+The materials here are intended to support **methodological reasoning, diagnostic analysis,\
+and qualitative comparison** of summarization approaches. They should not be interpreted as\
+statistically generalizable findings or as claims of policy effectiveness.\
+\
+---\
+\
+
+\f0\b Overview of Contents
+\f1\b0 \
+\
+1. Metric-Based Evaluation (Descriptive)\
+\
+Figures in this directory include comparisons across three summarization approaches:\
+- Extractive\
+- Abstractive\
+- Extracted\'96Abstractive (Hybrid)\
+\
+Evaluations use standard automatic metrics:\
+- BLEU\
+- BERTScore (recall, precision, F1)\
+- METEOR\
+\
+Visualizations include:\
+- Box plots illustrating score distributions\
+- Scatter plots comparing abstractive vs. extracted\'96abstractive outputs\
+- Analyses relating summary behavior to original document length\
+\
+These results are intended to highlight 
+\f2\i relative behaviors and trade-offs
+\f1\i0  among methods\
+(e.g., length sensitivity, variance, tails of score distributions), rather than to establish\
+absolute performance rankings.\
+\
+---\
+\
+2. Length and Interaction Analysis\
+\
+Several figures analyze the relationship between:\
+- original policy length\
+- summary length\
+- summary quality metrics\
+\
+These analyses suggest differential sensitivity of summarization approaches to document\
+length, particularly for longer policy texts. Observations are descriptive and were used\
+to inform discussion around model behavior and potential methodological limitations\
+(e.g., token constraints, abstraction bias).\
+\
+---\
+\
+3. Qualitative Summary Examples\
+\
+A small set of example summaries (extractive, abstractive, and hybrid) is included to\
+illustrate **stylistic and structural differences** across methods for selected policies.\
+These examples are provided for interpretability and comparison purposes only.\
+\
+---\
+\
+4. Exploratory Human Feedback (Formative)\
+\
+This directory includes visual summaries of **small-scale qualitative feedback** collected\
+from a limited number of domain-informed readers (e.g., political science background).\
+\
+Key characteristics:\
+- Small N\
+- Qualitative preference-based assessment\
+- No inferential statistics or claims of significance\
+\
+The purpose of this feedback was to surface early signals around:\
+- readability\
+- perceived completeness\
+- usefulness for policy review\
+\
+Observed preferences (e.g., toward extracted\'96abstractive summaries for longer policies)\
+are reported as **formative insights**, not conclusive evaluation.\
+\
+---\
+\
+5. Interface and Application Prototype\
+\
+\pard\pardeftab720\partightenfactor0
+\cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 The included interface figures and PDFs represent a 
+\f0\b research prototype concept
+\f1\b0  exploring how\kerning1\expnd0\expndtw0 \outl0\strokewidth0 \
+automated policy summaries might be contextualized alongside:\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 - policy feature indicators\
+- bill metadata\
+- public health trends (e.g., overdose mortality)\
+\
+This prototype concept was developed to support exploratory analysis and discussion of potential\
+policy-facing use cases. It is not a deployed system and was not evaluated as a production\
+tool.\
+\
+---\
+\
+
+\f0\b Notes and Limitations\
+
+\f1\b0 \
+- Raw policy texts are not included.\
+- Associated manuscripts are currently under review and are not publicly shared.\
+- All results should be interpreted within an exploratory research context.\
+\
+}
